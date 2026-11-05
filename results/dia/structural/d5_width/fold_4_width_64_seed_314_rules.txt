@@ -1,0 +1,115 @@
+RID	Label_0(b=0.0718)	Label_1(b=0.0699)	Support	Rule
+(-1, 33)	0.5306	-0.4809	0.2218	Chi4n > 1.389 & EState_VSA1 <= 18.436 & EState_VSA10 <= 23.881 & Kappa3 <= 6.398 & NumValenceElectrons <= 179.000 & SlogP_VSA10 <= 8.781 & SlogP_VSA3 <= 15.847 & fr_Al_OH_noTert <= -0.000
+(-1, 4)	-0.4139	0.4719	0.1569	EState_VSA8 > 0.000 & MinAbsEStateIndex > 0.054 & RingCount > 1.000 & Chi4n <= 5.577 & SMR_VSA7 <= 52.007 & SMR_VSA9 <= 5.750 & fr_aryl_methyl <= 1.000 & fr_phenol <= -0.000
+(-1, 38)	0.4344	-0.3426	0.2971	EState_VSA1 > 11.514 & MinPartialCharge > -0.497 & fr_HOCCN <= -0.000 & fr_NH2 <= -0.000 & fr_aldehyde <= 0.000 & fr_imide <= -0.000 & fr_para_hydroxylation <= 0.000
+(-1, 7)	-0.4340	0.3801	0.1318	EState_VSA1 > 0.000 & MaxAbsPartialCharge > 0.360 & SlogP_VSA2 > 18.017 & SlogP_VSA6 > 30.332 & FractionCSP3 <= 0.474 & NumAromaticRings <= 3.000 & fr_ArN <= -0.000 & fr_allylic_oxid <= -0.000
+(-1, 30)	-0.4173	0.3821	0.2573	SMR_VSA3 > 0.000 & EState_VSA9 <= 20.244 & MinEStateIndex <= -0.513 & NumAliphaticRings <= 2.000 & NumAromaticRings <= 3.000 & NumSaturatedRings <= 2.000 & fr_Imine <= -0.000 & fr_amidine <= 0.000
+(-1, 27)	-0.4167	0.3677	0.3326	fr_NH0 > -0.000 & RingCount <= 4.000 & fr_Imine <= -0.000 & fr_NH1 <= 1.000 & fr_piperdine <= 0.000 & fr_thiazole <= -0.000
+(-1, 44)	0.3674	-0.3888	0.3661	MaxAbsEStateIndex <= 12.668 & fr_ArN <= -0.000 & fr_NH2 <= -0.000 & fr_aniline <= -0.000 & fr_methoxy <= 0.000 & fr_priamide <= 0.000
+(-1, 21)	0.2699	-0.3880	0.4895	fr_Al_COO <= -0.000 & fr_ArN <= -0.000 & fr_C_O <= 1.000 & fr_alkyl_carbamate <= 0.000 & fr_aniline <= 1.000 & fr_priamide <= 0.000
+(-1, 14)	0.3611	-0.3252	0.4038	MaxAbsPartialCharge > 0.360 & MaxAbsPartialCharge <= 0.481 & PEOE_VSA2 <= 14.384 & fr_Ndealkylation1 <= 0.000 & fr_Ndealkylation2 <= 0.000 & fr_imide <= -0.000 & fr_phos_ester <= -0.000
+(-1, 26)	-0.3599	0.3060	0.4142	SMR_VSA5 > 19.449 & NumAliphaticRings <= 3.000 & NumSaturatedCarbocycles <= 1.000 & fr_bicyclic <= 3.000 & fr_piperdine <= 0.000 & fr_quatN <= -0.000 & fr_thiazole <= -0.000
+(-1, 28)	0.3498	-0.2722	0.5335	SMR_VSA5 <= 70.374 & SlogP_VSA10 <= 8.781 & fr_ArN <= -0.000 & fr_Ar_NH <= -0.000 & fr_NH1 <= 1.000 & fr_aniline <= 1.000 & fr_sulfonamd <= 0.000
+(-1, 79)	-0.3302	0.3396	0.6423	fr_hdrzine_1 | fr_lactone_1 | fr_sulfone_1 | NumSaturatedCarbocycles > -0.000 | PEOE_VSA2 > 9.589 | fr_aniline > -0.000 | fr_nitrile > -0.000
+(-1, 37)	0.3268	-0.3316	0.3389	PEOE_VSA6 <= 23.734 & fr_aldehyde <= 0.000 & fr_aryl_methyl <= -0.000 & fr_phenol <= -0.000 & fr_pyridine <= 0.000
+(-1, 18)	0.2962	-0.3239	0.3870	Kappa3 > 2.943 & MinAbsPartialCharge > 0.224 & EState_VSA11 <= 0.000 & fr_HOCCN <= -0.000 & fr_aldehyde <= 0.000 & fr_nitrile <= -0.000 & fr_para_hydroxylation <= 0.000
+(-1, 8)	0.3161	-0.3129	0.2531	EState_VSA10 > 9.130 & EState_VSA2 > 12.206 & SMR_VSA6 > -0.000 & EState_VSA10 <= 23.881 & fr_benzene <= 2.000 & fr_phos_acid <= 0.000 & fr_thiophene <= -0.000
+(-1, 31)	0.3154	-0.2786	0.3598	BertzCT > 595.432 & Chi2n > 3.607 & MaxAbsEStateIndex > 11.152 & MaxEStateIndex > 11.152 & SMR_VSA5 <= 70.374 & fr_alkyl_carbamate <= 0.000 & fr_priamide <= 0.000 & fr_quatN <= -0.000
+(-1, 57)	0.1994	-0.3126	0.5209	EState_VSA4 > 37.341 | NumAliphaticRings > 3.000 | SMR_VSA6 > 26.210 | fr_HOCCN > -0.000 | fr_bicyclic > 1.000 | fr_piperdine > 0.000 | fr_unbrch_alkane > 0.000
+(-1, 64)	-0.3016	0.2080	0.5188	fr_furan_1 | fr_hdrzine_1 | PEOE_VSA12 > 5.907 | SMR_VSA5 > 70.374 | fr_aniline > 1.000 | fr_sulfonamd > 0.000 | MolMR <= 61.318
+(-1, 36)	0.3011	-0.1566	0.2992	Chi4v > 2.792 & PEOE_VSA1 > 14.743 & PEOE_VSA9 > -0.000 & MinEStateIndex <= -0.033 & fr_N_O <= 0.000 & fr_alkyl_carbamate <= 0.000 & fr_nitro <= -0.000 & fr_quatN <= -0.000
+(-1, 41)	0.2987	-0.2643	0.3975	PEOE_VSA9 > 6.104 & PEOE_VSA14 <= 11.361 & fr_ArN <= -0.000 & fr_N_O <= 0.000 & fr_aldehyde <= 0.000 & fr_benzene <= 2.000 & fr_priamide <= 0.000 & fr_pyridine <= 0.000
+(-1, 46)	0.2964	-0.2470	0.3075	MolMR > 61.318 & EState_VSA11 <= 0.000 & PEOE_VSA7 <= 37.615 & fr_aldehyde <= 0.000 & fr_phos_ester <= -0.000 & fr_quatN <= -0.000
+(-1, 10)	0.1899	-0.2939	0.4226	MolMR > 61.318 & NumAliphaticRings <= 3.000 & PEOE_VSA12 <= 5.907 & fr_Al_OH_noTert <= 1.000 & fr_Ndealkylation2 <= 0.000 & fr_piperzine <= 0.000
+(-1, 94)	0.2912	-0.2508	0.5293	Chi4n > 5.577 | EState_VSA6 > 24.265 | Kappa2 > 11.039 | SMR_VSA9 > 11.499 | fr_Imine > -0.000 | fr_aldehyde > 0.000 | fr_aryl_methyl > 1.000 | fr_ether > 2.000
+(-1, 20)	-0.2905	0.2441	0.3410	PEOE_VSA6 > -0.000 & Kappa2 <= 8.618 & MinAbsPartialCharge <= 0.340 & PEOE_VSA8 <= 30.697 & fr_HOCCN <= -0.000 & fr_Imine <= -0.000 & fr_N_O <= 0.000 & fr_unbrch_alkane <= 0.000
+(-1, 2)	0.2874	-0.1778	0.2971	EState_VSA2 > 12.206 & fr_N_O <= 0.000 & fr_aldehyde <= 0.000 & fr_ester <= -0.000 & fr_phos_ester <= -0.000 & fr_pyridine <= 0.000 & fr_quatN <= -0.000 & fr_sulfonamd <= 0.000
+(-1, 23)	-0.2107	0.2781	0.3996	Chi3n <= 7.379 & PEOE_VSA8 <= 23.204 & fr_HOCCN <= -0.000 & fr_Imine <= -0.000 & fr_Nhpyrrole <= -0.000 & fr_alkyl_halide <= 0.000 & fr_piperdine <= 0.000 & fr_unbrch_alkane <= 0.000
+(-1, 86)	0.2640	-0.2584	0.4874	fr_term_acetylene_1 | Chi3n > 7.379 | HeavyAtomMolWt > 444.057 | MaxPartialCharge > 0.344 | fr_Imine > -0.000 | fr_alkyl_halide > 0.000 | fr_nitro > -0.000 | BalabanJ <= 1.578
+(-1, 65)	-0.2611	0.2355	0.6987	fr_hdrzone_1 | fr_oxime_1 | PEOE_VSA6 > 42.465 | fr_NH2 > -0.000 | EState_VSA10 <= 9.130 | PEOE_VSA8 <= 6.042 | SMR_VSA6 <= -0.000 | TPSA <= 40.500
+(-1, 60)	0.1130	-0.2606	0.5272	RingCount > 4.000 | SMR_VSA3 > 14.602 | fr_HOCCN > -0.000 | fr_Imine > -0.000 | fr_bicyclic > 3.000 | fr_piperdine > 0.000 | fr_thiazole > -0.000 | fr_unbrch_alkane > 0.000
+(-1, 102)	-0.1420	0.2598	0.7029	Chi2n > 9.613 | Chi3v > 6.305 | PEOE_VSA11 > 0.000 | PEOE_VSA2 > 14.384 | fr_Al_OH > 1.000 | fr_Al_OH_noTert > -0.000 | fr_imide > -0.000
+(-1, 16)	0.2593	-0.2320	0.6276	PEOE_VSA1 > 5.317 & SMR_VSA2 <= -0.000 & fr_ArN <= -0.000 & fr_Ar_NH <= -0.000 & fr_Nhpyrrole <= -0.000 & fr_aniline <= 1.000 & fr_nitrile <= -0.000
+(-1, 87)	0.2532	-0.0850	0.5293	NumAromaticRings > 3.000 | NumSaturatedHeterocycles > 1.000 | fr_Imine > -0.000 | fr_aldehyde > 0.000 | fr_ketone > 0.000 | fr_piperdine > 0.000 | SMR_VSA10 <= 5.907
+(-1, 52)	0.2486	-0.2530	0.7343	NumAliphaticRings > 3.000 | NumAromaticRings > 3.000 | PEOE_VSA8 > 30.697 | SMR_VSA9 > 11.499 | fr_alkyl_halide > 0.000 | fr_para_hydroxylation > 0.000 | EState_VSA1 <= 0.000 | SMR_VSA5 <= 19.449
+(-1, 97)	-0.2343	0.2517	0.6987	fr_hdrzone_1 | fr_nitro_arom_nonortho_1 | SMR_VSA5 > 70.374 | fr_priamide > 0.000 | fr_quatN > -0.000 | EState_VSA10 <= 9.130 | PEOE_VSA9 <= 6.104
+(-1, 40)	0.2499	-0.0863	0.3745	NumRotatableBonds > 2.000 & EState_VSA9 <= 20.244 & SlogP_VSA10 <= 8.781 & SlogP_VSA7 <= -0.000 & fr_ArN <= -0.000 & fr_NH2 <= -0.000 & fr_methoxy <= 0.000
+(-1, 42)	0.2489	-0.2176	0.4561	HallKierAlpha > -2.370 & NumHAcceptors <= 7.000 & fr_COO <= 0.000 & fr_COO2 <= 0.000 & fr_C_O_noCOO <= 2.000 & fr_nitrile <= -0.000 & fr_piperzine <= 0.000
+(-1, 9)	0.2448	-0.2190	0.1799	EState_VSA3 > 6.421 & FractionCSP3 > 0.348 & EState_VSA10 <= 23.881 & VSA_EState10 <= 2.578 & fr_Ar_N <= -0.000 & fr_ketone <= 0.000 & fr_nitrile <= -0.000
+(-1, 12)	0.2435	-0.1743	0.3577	EState_VSA9 <= 10.873 & PEOE_VSA14 <= 11.361 & fr_Al_COO <= -0.000 & fr_ArN <= -0.000 & fr_C_O <= 2.000 & fr_nitrile <= -0.000 & fr_priamide <= 0.000 & fr_unbrch_alkane <= 0.000
+(-1, 90)	-0.1480	0.2392	0.7280	fr_SH_1 | fr_oxime_1 | PEOE_VSA10 > 11.585 | fr_methoxy > 0.000 | fr_para_hydroxylation > 0.000 | Chi1n <= 4.924 | Kappa1 <= 11.469 | MinAbsEStateIndex <= 0.019
+(-1, 104)	-0.2351	0.1798	0.6381	NumAromaticCarbocycles > 2.000 | fr_ArN > -0.000 | fr_HOCCN > -0.000 | fr_aldehyde > 0.000 | fr_priamide > 0.000 | EState_VSA2 <= 6.104 | FractionCSP3 <= 0.226 | SMR_VSA6 <= -0.000
+(-1, 17)	-0.2320	0.1940	0.4205	Kappa3 > 2.199 & MolLogP > 0.208 & SlogP_VSA11 <= 5.750 & fr_Imine <= -0.000 & fr_alkyl_halide <= 0.000 & fr_nitro_arom <= 0.000 & fr_para_hydroxylation <= 0.000
+(-1, 0)	0.1991	-0.2214	0.4079	EState_VSA2 > 0.000 & MaxEStateIndex > 11.152 & MolMR > 61.318 & EState_VSA10 <= 23.881 & fr_Al_OH <= 1.000 & fr_phos_acid <= 0.000 & fr_phos_ester <= -0.000
+(-1, 85)	0.2194	-0.1551	0.6255	fr_dihydropyridine_1 | SMR_VSA9 > 11.499 | fr_ether > 2.000 | fr_nitro_arom > 0.000 | fr_sulfide > -0.000 | fr_thiazole > -0.000 | EState_VSA1 <= 0.000 | SMR_VSA5 <= 19.449
+(-1, 61)	-0.1906	0.2130	0.6151	fr_hdrzone_1 | LabuteASA > 172.538 | MaxAbsPartialCharge > 0.481 | fr_ArN > -0.000 | fr_aniline > 1.000 | fr_imide > -0.000 | fr_nitrile > -0.000
+(-1, 66)	0.2085	-0.1490	0.6862	NumAliphaticRings > 3.000 | SMR_VSA6 > 26.210 | fr_Ar_NH > -0.000 | fr_nitro_arom > 0.000 | fr_sulfide > -0.000 | PEOE_VSA7 <= 12.133 | SMR_VSA10 <= 11.595
+(-1, 89)	-0.1388	0.2077	0.6778	fr_hdrzine_1 | PEOE_VSA12 > 0.000 | SMR_VSA5 > 70.374 | fr_sulfonamd > 0.000 | MaxAbsPartialCharge <= 0.360 | PEOE_VSA8 <= 6.042
+(-1, 25)	0.1737	-0.2047	0.4623	SMR_VSA6 > 6.545 & fr_Al_COO <= -0.000 & fr_ArN <= -0.000 & fr_COO <= 0.000 & fr_COO2 <= 0.000 & fr_priamide <= 0.000 & fr_sulfide <= -0.000
+(-1, 84)	0.2023	-0.1073	0.6653	fr_dihydropyridine_1 | MaxPartialCharge > 0.344 | SMR_VSA9 > 11.499 | fr_Imine > -0.000 | fr_Nhpyrrole > -0.000 | fr_alkyl_halide > 0.000 | fr_piperdine > 0.000 | fr_C_O <= 0.000
+(-1, 88)	0.2021	-0.1316	0.9059	BalabanJ > 2.204 | Chi4v > 4.601 | PEOE_VSA6 > 30.332 | SMR_VSA10 > 23.099 | fr_NH2 > 1.000 | fr_aryl_methyl > -0.000 | fr_piperzine > 0.000
+(-1, 76)	-0.2019	0.0980	0.6548	PEOE_VSA12 > 5.907 | SMR_VSA1 > 32.275 | fr_Al_OH > 1.000 | fr_Al_OH_noTert > -0.000 | BertzCT <= 595.432 | SMR_VSA7 <= 11.649
+(-1, 82)	-0.1401	0.2013	0.6967	fr_lactone_1 | MaxEStateIndex > 13.345 | PEOE_VSA2 > 14.384 | fr_Ar_OH > 0.000 | fr_aldehyde > 0.000 | fr_imidazole > -0.000 | fr_ketone_Topliss > -0.000 | TPSA <= 60.160
+(-1, 105)	-0.2012	0.1754	0.5774	fr_aldehyde > 0.000 | fr_priamide > 0.000 | Kappa1 <= 11.469 | Kappa2 <= 4.378 | LabuteASA <= 95.978 | MinAbsEStateIndex <= 0.019 | SlogP_VSA3 <= 6.545
+(-1, 99)	0.1991	-0.1569	0.6255	EState_VSA4 > 25.683 | NumAromaticRings > 3.000 | SMR_VSA2 > -0.000 | fr_Imine > -0.000 | fr_imidazole > -0.000 | fr_nitro > -0.000 | MinAbsPartialCharge <= 0.137 | PEOE_VSA7 <= 12.133
+(-1, 45)	0.1503	-0.1943	0.5586	MinPartialCharge > -0.497 & MaxAbsEStateIndex <= 13.345 & fr_ArN <= -0.000 & fr_C_O_noCOO <= 2.000 & fr_aniline <= 1.000
+(-1, 53)	0.1942	-0.1450	0.6820	fr_urea_1 | EState_VSA11 > 0.000 | PEOE_VSA5 > 0.000 | SMR_VSA10 > 33.296 | SlogP_VSA11 > 5.750 | fr_aryl_methyl > 1.000 | fr_piperdine > 0.000 | SMR_VSA5 <= 19.449
+(-1, 98)	-0.0986	0.1917	0.6987	fr_SH_1 | PEOE_VSA6 > 23.734 | SlogP_VSA6 > 40.739 | VSA_EState9 > 73.184 | fr_ArN > -0.000 | fr_imide > -0.000 | fr_quatN > -0.000
+(-1, 70)	-0.1902	0.1019	0.6255	EState_VSA10 > 23.881 | ExactMolWt > 470.231 | PEOE_VSA11 > 0.000 | PEOE_VSA2 > 14.384 | SlogP_VSA10 > 8.781 | fr_ArN > -0.000 | fr_aniline > 1.000 | fr_imide > -0.000
+(-1, 1)	0.1892	-0.0988	0.2259	SlogP_VSA1 > 5.317 & FractionCSP3 <= 0.750 & PEOE_VSA6 <= 42.465 & fr_Al_OH_noTert <= -0.000 & fr_Ar_NH <= -0.000 & fr_Ndealkylation1 <= 0.000 & fr_ketone_Topliss <= -0.000
+(-1, 108)	0.0928	-0.1840	0.6904	EState_VSA9 > 20.244 | NumAromaticRings > 3.000 | SMR_VSA10 > 33.296 | SMR_VSA9 > 11.499 | fr_nitro_arom > 0.000 | EState_VSA1 <= 0.000 | NumAromaticRings <= -0.000
+(-1, 54)	-0.1172	0.1839	0.6695	NumSaturatedCarbocycles > -0.000 | PEOE_VSA12 > 5.907 | fr_Al_OH > 0.000 | fr_COO > 0.000 | fr_allylic_oxid > -0.000 | fr_sulfonamd > 0.000
+(-1, 62)	0.1817	-0.1640	0.6967	fr_lactam_1 | fr_urea_1 | fr_alkyl_halide > 0.000 | fr_phenol > -0.000 | fr_phenol_noOrthoHbond > -0.000 | SMR_VSA10 <= 11.595 | SMR_VSA5 <= 19.449
+(-1, 75)	0.1814	-0.1527	0.7657	fr_dihydropyridine_1 | EState_VSA4 > 25.683 | SMR_VSA9 > 5.750 | fr_alkyl_halide > 0.000 | fr_pyridine > 0.000 | fr_unbrch_alkane > 0.000 | NumAliphaticRings <= 0.000
+(-1, 59)	-0.1808	0.0572	0.6778	EState_VSA10 > 15.320 | MaxEStateIndex > 13.345 | SMR_VSA5 > 70.374 | fr_Al_OH > 0.000 | fr_Al_OH_noTert > -0.000 | fr_aniline > -0.000
+(-1, 111)	-0.1565	0.1756	0.7803	EState_VSA8 > 16.724 | SMR_VSA5 > 19.449 | fr_allylic_oxid > -0.000 | fr_phenol > -0.000 | fr_sulfide > -0.000
+(-1, 110)	0.1748	-0.0568	0.5209	fr_morpholine_1 | fr_oxime_1 | RingCount > 4.000 | fr_NH1 > 1.000 | fr_imide > -0.000 | fr_piperdine > 0.000 | MaxPartialCharge <= 0.137 | SMR_VSA10 <= 5.907
+(-1, 73)	-0.1746	0.1148	0.6046	NumHAcceptors > 7.000 | NumSaturatedCarbocycles > -0.000 | PEOE_VSA2 > 14.384 | fr_Nhpyrrole > -0.000 | fr_allylic_oxid > -0.000 | fr_aniline > 1.000 | fr_nitrile > -0.000
+(-1, 55)	0.1719	-0.0198	0.7197	SlogP_VSA11 > 5.750 | fr_Imine > -0.000 | fr_NH2 > 1.000 | fr_alkyl_halide > 0.000 | fr_phos_ester > -0.000 | MinAbsEStateIndex <= 0.054 | SMR_VSA5 <= 19.449 | SlogP_VSA5 <= 6.924
+(-1, 77)	0.1719	-0.0858	0.5230	fr_urea_1 | EState_VSA8 > 30.596 | MinAbsPartialCharge > 0.340 | NumAromaticRings > 3.000 | SMR_VSA6 > 26.210 | fr_phenol > -0.000
+(-1, 100)	0.1699	-0.1263	0.5565	EState_VSA1 > 35.551 | NumAromaticHeterocycles > 1.000 | SlogP_VSA3 > 20.804 | fr_Imine > -0.000 | fr_imide > -0.000 | fr_nitro_arom > 0.000 | fr_quatN > -0.000 | EState_VSA9 <= 0.000
+(-1, 69)	0.1102	-0.1676	0.7301	MinAbsPartialCharge > 0.340 | NumSaturatedHeterocycles > 1.000 | fr_Ar_COO > 0.000 | fr_NH2 > 1.000 | fr_alkyl_halide > 0.000 | fr_phenol_noOrthoHbond > -0.000 | SMR_VSA10 <= 16.927
+(-1, 80)	-0.1615	0.1559	0.7469	fr_SH_1 | NumSaturatedHeterocycles > -0.000 | fr_aryl_methyl > 1.000 | fr_nitrile > -0.000 | fr_pyridine > 0.000 | fr_quatN > -0.000 | MaxAbsPartialCharge <= 0.360 | NumRotatableBonds <= 4.000
+(-1, 81)	-0.1612	0.0874	0.6820	Chi0n > 19.108 | PEOE_VSA6 > 23.734 | fr_Ar_NH > -0.000 | fr_Nhpyrrole > -0.000 | fr_sulfide > -0.000 | MinPartialCharge <= -0.497
+(-1, 11)	0.1603	-0.0909	0.0879	Chi1v > 9.135 & HeavyAtomMolWt > 444.057 & Kappa3 > 2.943 & SMR_VSA5 <= 70.374 & fr_alkyl_carbamate <= 0.000 & fr_nitro <= -0.000 & fr_nitro_arom <= 0.000
+(-1, 78)	0.1202	-0.1601	0.5397	EState_VSA1 > 35.551 | MolWt > 470.567 | fr_COO2 > 1.000 | fr_aryl_methyl > 1.000 | fr_guanido > 0.000 | fr_thiazole > -0.000 | EState_VSA9 <= 0.000 | HallKierAlpha <= -2.970
+(-1, 95)	-0.0562	0.1565	0.7950	LabuteASA > 172.538 | PEOE_VSA10 > 11.585 | PEOE_VSA11 > 0.000 | SMR_VSA2 > -0.000 | SlogP_VSA4 > 17.401 | fr_C_O > 2.000 | fr_priamide > 0.000 | MaxAbsPartialCharge <= 0.360
+(-1, 68)	-0.1559	0.1004	0.5858	fr_sulfone_1 | fr_C_O > 2.000 | fr_N_O > 0.000 | fr_aldehyde > 0.000 | fr_priamide > 0.000 | MaxEStateIndex <= 11.152 | TPSA <= 40.500
+(-1, 58)	-0.1202	0.1544	0.6485	EState_VSA8 > 16.724 | PEOE_VSA10 > 11.585 | fr_ArN > -0.000 | fr_para_hydroxylation > 0.000 | fr_sulfide > -0.000
+(-1, 71)	-0.1030	0.1494	0.7615	fr_hdrzone_1 | MolLogP > 3.415 | NumSaturatedCarbocycles > -0.000 | PEOE_VSA7 > 37.615 | fr_Al_COO > -0.000 | fr_Al_OH_noTert > -0.000
+(-1, 83)	-0.1466	0.0729	0.7594	fr_hdrzine_1 | EState_VSA11 > 0.000 | MinAbsEStateIndex > 0.054 | VSA_EState10 > 2.578 | fr_ArN > -0.000 | fr_NH0 > 3.000 | fr_thiazole > -0.000
+(-1, 13)	-0.1462	0.1093	0.2259	EState_VSA5 > -0.000 & Chi3v <= 6.305 & EState_VSA4 <= 37.341 & NumAromaticRings <= 3.000 & PEOE_VSA3 <= 9.589 & fr_para_hydroxylation <= 0.000 & fr_piperzine <= 0.000 & fr_unbrch_alkane <= 0.000
+(-1, 56)	0.0931	-0.1443	0.3222	SMR_VSA3 > 14.602 | fr_Imine > -0.000 | fr_N_O > 0.000 | fr_amidine > 0.000 | fr_ether > 2.000 | fr_imidazole > -0.000 | fr_phos_acid > 0.000
+(-1, 103)	0.0042	-0.1433	0.7197	fr_tetrazole_1 | NumAromaticRings > 3.000 | fr_Ar_NH > -0.000 | fr_N_O > 0.000 | fr_alkyl_halide > 0.000 | fr_unbrch_alkane > 0.000 | Kappa1 <= 17.938
+(-1, 101)	0.1431	-0.0522	0.5397	EState_VSA11 > 0.000 | NumAromaticRings > 3.000 | RingCount > 4.000 | fr_benzene > 2.000 | fr_bicyclic > 3.000 | fr_phenol_noOrthoHbond > -0.000 | fr_thiazole > -0.000 | SMR_VSA10 <= 11.595
+(-1, 67)	0.1398	-0.0398	0.7887	fr_dihydropyridine_1 | fr_alkyl_halide > 0.000 | fr_phenol_noOrthoHbond > -0.000 | fr_piperdine > 0.000 | fr_thiazole > -0.000 | EState_VSA10 <= 10.085 | EState_VSA9 <= 0.000 | Kappa3 <= 2.199
+(-1, 3)	-0.1397	0.1039	0.0251	NumAliphaticHeterocycles > 0.000 & fr_aniline > -0.000 & Chi0v <= 17.291 & EState_VSA4 <= 25.683 & MaxEStateIndex <= 13.345 & NumHAcceptors <= 4.000 & PEOE_VSA11 <= 0.000 & fr_Al_OH_noTert <= 1.000
+(-1, 74)	0.1366	-0.0643	0.8159	Chi4n > 5.577 | EState_VSA10 > 9.130 | Ipc > 3058311.083 | fr_imidazole > -0.000 | fr_unbrch_alkane > 0.000 | MinAbsEStateIndex <= 0.054 | MolLogP <= 0.208
+(-1, 107)	0.0893	-0.1335	0.5858	HeavyAtomCount > 33.000 | HeavyAtomMolWt > 444.057 | NumAromaticRings > 3.000 | fr_Al_OH > 1.000 | fr_Al_OH_noTert > 1.000 | fr_Imine > -0.000 | fr_ester > -0.000 | SMR_VSA10 <= 5.907
+(-1, 72)	0.1318	-0.0389	0.6067	fr_dihydropyridine_1 | HallKierAlpha > -1.060 | NumAliphaticRings > 3.000 | NumAromaticHeterocycles > 1.000 | NumSaturatedCarbocycles > 1.000 | fr_phenol_noOrthoHbond > -0.000 | fr_unbrch_alkane > 0.000 | ExactMolWt <= 236.078
+(-1, 6)	-0.1306	0.1294	0.4372	NumAromaticRings <= 3.000 & VSA_EState8 <= 1.677 & fr_Ar_N <= -0.000 & fr_N_O <= 0.000 & fr_Nhpyrrole <= -0.000 & fr_piperzine <= 0.000 & fr_thiazole <= -0.000 & fr_unbrch_alkane <= 0.000
+(-1, 106)	-0.0874	0.1301	0.7301	fr_urea_1 | MolLogP > 4.576 | fr_Al_OH_noTert > -0.000 | fr_bicyclic > 0.000 | fr_methoxy > 0.000 | MinAbsEStateIndex <= 0.019
+(-1, 39)	0.1289	0.0225	0.0084	MaxAbsPartialCharge > 0.360 & RingCount > 3.000 & SMR_VSA6 > 26.210 & SMR_VSA9 > 5.750 & MolLogP <= 4.576 & SlogP_VSA6 <= 52.256 & fr_NH2 <= -0.000
+(-1, 96)	-0.0711	0.1249	0.8096	fr_sulfone_1 | EState_VSA9 > 4.737 | MolLogP > 4.576 | PEOE_VSA9 > 17.461 | fr_Al_COO > 1.000 | fr_aniline > -0.000 | fr_benzene > 2.000 | fr_unbrch_alkane > 0.000
+(-1, 92)	0.1243	-0.1031	0.6464	fr_nitroso_1 | Chi3v > 6.305 | NumAromaticRings > 3.000 | PEOE_VSA9 > 24.080 | fr_Imine > -0.000 | fr_unbrch_alkane > 0.000 | MinAbsEStateIndex <= 0.054
+(-1, 51)	-0.0018	-0.1226	0.4561	MinAbsEStateIndex > 0.357 | fr_phenol_noOrthoHbond > -0.000 | MolLogP <= 0.208 | NumValenceElectrons <= 86.000 | PEOE_VSA7 <= 12.133 | VSA_EState9 <= 33.400
+(-1, 22)	-0.1192	0.0735	0.1192	EState_VSA5 > -0.000 & Kappa2 > 5.770 & NumSaturatedRings <= 1.000 & VSA_EState8 <= 0.000 & fr_Imine <= -0.000 & fr_Nhpyrrole <= -0.000 & fr_aryl_methyl <= -0.000 & fr_piperdine <= 0.000
+(-1, 47)	-0.0550	0.1135	0.1213	SMR_VSA10 > 5.907 & fr_NH0 > 1.000 & Chi1 <= 13.935 & fr_Imine <= -0.000 & fr_guanido <= 0.000 & fr_nitro_arom <= 0.000 & fr_unbrch_alkane <= 0.000
+(-1, 35)	-0.1044	-0.0251	0.0167	EState_VSA8 > 16.724 & SMR_VSA10 > 16.927 & Chi3n <= 7.379 & EState_VSA10 <= 9.130 & NOCount <= 4.000 & RingCount <= 3.000 & SlogP_VSA1 <= 5.317 & fr_piperdine <= 0.000
+(-1, 93)	-0.1035	0.0363	0.9623	PEOE_VSA3 > 4.795 | PEOE_VSA4 > 0.000 | PEOE_VSA8 > 23.204 | SlogP_VSA6 > 52.256 | fr_N_O > 0.000 | PEOE_VSA2 <= 4.900 | PEOE_VSA6 <= 12.133 | SlogP_VSA1 <= 5.317
+(-1, 29)	0.0844	-0.1009	0.1067	EState_VSA4 > -0.000 & Kappa1 <= 24.583 & NumAliphaticHeterocycles <= 0.000 & PEOE_VSA1 <= 10.213 & fr_Al_COO <= -0.000 & fr_ArN <= -0.000 & fr_COO <= 0.000 & fr_NH0 <= 1.000
+(-1, 50)	0.0986	-0.0847	0.6297	fr_dihydropyridine_1 | FractionCSP3 > 0.750 | NumAromaticHeterocycles > 1.000 | fr_Imine > -0.000 | fr_benzene > 2.000 | fr_thiazole > -0.000 | fr_unbrch_alkane > 0.000 | MinAbsEStateIndex <= 0.054
+(-1, 15)	-0.0979	-0.0252	0.0649	EState_VSA10 > 15.320 & EState_VSA9 > 4.737 & PEOE_VSA6 > 23.734 & RingCount > 1.000 & PEOE_VSA7 <= 63.970 & fr_Imine <= -0.000 & fr_phenol_noOrthoHbond <= -0.000 & fr_piperdine <= 0.000
+(-1, 63)	-0.0960	0.0656	0.6046	SMR_VSA5 > 70.374 | SlogP_VSA7 > -0.000 | fr_alkyl_carbamate > 0.000 | fr_priamide > 0.000 | Chi4v <= 2.792 | Kappa1 <= 11.469
+(-1, 32)	-0.0838	0.0953	0.0900	Chi2n > 3.607 & EState_VSA9 > 0.000 & fr_NH1 > -0.000 & Chi4v <= 6.287 & PEOE_VSA14 <= 5.969 & PEOE_VSA6 <= 30.332 & fr_alkyl_halide <= 0.000 & fr_piperdine <= 0.000
+(-1, 48)	-0.0914	0.0107	0.0502	EState_VSA8 > 0.000 & EState_VSA9 <= 20.244 & MolMR <= 61.318 & RingCount <= 3.000 & SlogP_VSA4 <= 10.501 & VSA_EState8 <= 0.000 & fr_Ar_OH <= 0.000 & fr_thiazole <= -0.000
+(-1, 112)	0.0881	-0.0347	0.6318	EState_VSA8 > 30.596 | NumAromaticRings > 3.000 | SlogP_VSA11 > 5.750 | fr_Ar_OH > 0.000 | fr_Imine > -0.000 | fr_alkyl_halide > 0.000 | SMR_VSA10 <= 11.595
+(-1, 109)	0.0877	0.0075	0.8577	SMR_VSA3 > 14.602 | SMR_VSA6 > 26.210 | fr_NH1 > 1.000 | fr_alkyl_halide > 0.000 | fr_piperdine > 0.000 | EState_VSA5 <= 7.110 | Ipc <= -44246.622 | Kappa3 <= 2.199
+(-1, 24)	0.0811	0.0852	0.0021	EState_VSA10 > 9.130 & RingCount > 3.000 & SlogP_VSA10 > 0.000 & fr_alkyl_halide > 0.000 & NumHAcceptors <= 4.000 & PEOE_VSA2 <= 14.384 & SMR_VSA5 <= 70.374 & SlogP_VSA4 <= -0.000
+(-1, 49)	0.0622	-0.0841	0.6590	PEOE_VSA5 > 0.000 | fr_Imine > -0.000 | fr_alkyl_halide > 0.000 | fr_imidazole > -0.000 | fr_para_hydroxylation > 0.000 | fr_phenol_noOrthoHbond > -0.000 | fr_piperdine > 0.000 | PEOE_VSA6 <= -0.000
+(-1, 34)	-0.0494	0.0822	0.0063	Kappa3 > 2.199 & NumHAcceptors > 4.000 & NumSaturatedHeterocycles > -0.000 & MinAbsPartialCharge <= 0.340 & PEOE_VSA9 <= -0.000 & fr_aryl_methyl <= -0.000 & fr_piperdine <= 0.000 & fr_unbrch_alkane <= 0.000
+(-1, 43)	-0.0729	-0.0310	0.0021	PEOE_VSA3 > 0.000 & SMR_VSA5 > 19.449 & fr_NH2 > -0.000 & Chi3n <= 4.624 & EState_VSA2 <= 6.104 & PEOE_VSA9 <= -0.000 & fr_COO2 <= 1.000 & fr_NH2 <= 1.000
+(-1, 19)	0.0002	-0.0302	0.0021	Chi1 > 13.935 & Chi1n > 4.924 & ExactMolWt > 470.231 & fr_methoxy > 0.000 & EState_VSA5 <= -0.000 & PEOE_VSA12 <= 0.000 & fr_COO <= 0.000 & fr_para_hydroxylation <= 0.000
+(-1, 5)	0.0049	-0.0192	0.0921	HeavyAtomMolWt > 280.198 & MolWt > 296.478 & TPSA > 40.500 & NumHAcceptors <= 4.000 & PEOE_VSA12 <= 0.000 & VSA_EState9 <= 73.184 & fr_aniline <= 1.000 & fr_pyridine <= 0.000
+(-1, 91)	-0.0082	0.0064	0.7050	fr_tetrazole_1 | MinEStateIndex > -0.513 | fr_Ar_OH > 0.000 | fr_amidine > 0.000 | fr_phenol > -0.000 | fr_piperdine > 0.000 | EState_VSA4 <= -0.000 | SMR_VSA10 <= 11.595
+############################################################

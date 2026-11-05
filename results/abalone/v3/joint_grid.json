@@ -1,0 +1,966 @@
+{
+  "0": [
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 50,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    }
+  ],
+  "1": [
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    }
+  ],
+  "2": [
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 40,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    }
+  ],
+  "3": [
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 40,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    }
+  ],
+  "4": [
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    }
+  ],
+  "full": [
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 20,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": 4,
+      "depth": 1
+    },
+    {
+      "position": "quantile",
+      "count": 50,
+      "width": 256,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    },
+    {
+      "position": "tree",
+      "count": 20,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    {
+      "position": "local_supervised",
+      "count": 20,
+      "width": 64,
+      "fanin": null,
+      "depth": 1
+    }
+  ]
+}

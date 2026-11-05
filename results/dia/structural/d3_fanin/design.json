@@ -1,0 +1,60 @@
+{
+  "round": "D3 maximum hard connections per logical node",
+  "anchor": {
+    "threshold": "random",
+    "structure": "5@32",
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false
+  },
+  "caps": [
+    null,
+    16,
+    8
+  ],
+  "seeds": [
+    314,
+    2718
+  ],
+  "first_design_sha256": "2697ba9eab20111cbe27b273d37f873b4624ccfcadddc66bd915ab588155f08e",
+  "second_design_sha256": "8fb2e502b93d0eb1bbaede126f9239ffe49ccc07bd422bb0ae845d22f6057cb6",
+  "second_inner_sha256": {
+    "0": "1ad85c4a3dfc56a88c7a64e7b93ac759ea40353865324098b805a9e8293461d8",
+    "1": "80d01f7a244041dc0a88fc97bcfe1fc59e10feb3e8cb8d86a7d0c95399475033",
+    "2": "ace547e8c8835875fabe7552b6bc644dde9bcdd3d6963f3c5195ab08fc53af1c",
+    "3": "8d7a69adeee10936b462621a4c4b0dc7a325288ab8020b42971368c2916ead43",
+    "4": "1039b966965fd7ea2cc569f4dfa42f736fb75549841d8baeb79a6600b96bcd7a"
+  },
+  "previous_choices": {
+    "0": {
+      "strategy": "random",
+      "count": 10
+    },
+    "1": {
+      "strategy": "random",
+      "count": 5
+    },
+    "2": {
+      "strategy": "supervised",
+      "count": 5
+    },
+    "3": {
+      "strategy": "random",
+      "count": 5
+    },
+    "4": {
+      "strategy": "quantile",
+      "count": 5
+    }
+  },
+  "outer_folds": 5,
+  "selection": "highest mean inner positive F1; tie: fewer hard edges, then lower cap",
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "info_sha256": "280dd417560cb2056e7d2e84db2c8c17d45b81a5cf39bf2c586b539bbe4ef25a"
+}

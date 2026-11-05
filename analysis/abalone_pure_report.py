@@ -297,7 +297,7 @@ Support 是规则在当前训练集合中的激活比例；0/1 支持度为训�
 
 训练次数包含早停试训后的完整集合重训；累计轮数同样计入两段。记录用时为各 trial 的实际耗时之和，包含该 trial 的输出头拟合与导出，未包括历史复现、全数据最终训练、报告生成及中断等待；没有运行时价格数据，不把机器时间换算成货币费用。逐次配置、训练索引、停止曲线和耗时保留在 trials/。运行入口为 `python experiments/abalone_pure_rrl.py all`；训练结束后执行 `python analysis/abalone_pure_report.py` 重新核查并生成本报告。
 
-本轮重新聚焦纯规则表示，但仍反复研究同一份 Abalone 数据。当前成绩属于自适应内部评价，换训练种子或重做同一五折不能构成独立确认；不能承诺纯 RRL 必须超过 RF，也不能只保留有利尝试。第二至第四轮混合模型的结果和失败对照完整保留，参见 [第二轮](ABALONE-EXPLORATION.md)、[第三轮](ABALONE-ROUND3.md)；本轮相应方案见 [纯 RRL 计划](ABALONE-RRL-PLAN.md)。
+本轮重新聚焦纯规则表示，但仍反复研究同一份 Abalone 数据。当前成绩属于自适应内部评价，换训练种子或重做同一五折不能构成独立确认；不能承诺纯 RRL 必须超过 RF，也不能只保留有利尝试。第二至第四轮混合模型的结果和失败对照完整保留，参见 [第二轮](ABALONE-EXPLORATION.md)、[第三轮](ABALONE-ROUND3.md)；本轮冻结的具体候选与训练参数见 [design.json](../results/abalone/pure_rrl/design.json)。
 '''
     (ROOT/'docs/ABALONE-PURE-RRL.md').write_text(text)
     print(summary.round(5).to_string())

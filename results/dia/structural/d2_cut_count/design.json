@@ -1,0 +1,44 @@
+{
+  "round": "D2 number of fixed candidate cuts",
+  "anchor": {
+    "threshold": "random",
+    "structure": "5@32",
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false
+  },
+  "counts": [
+    5,
+    10,
+    20
+  ],
+  "seeds": [
+    314,
+    2718
+  ],
+  "previous_design_sha256": "2697ba9eab20111cbe27b273d37f873b4624ccfcadddc66bd915ab588155f08e",
+  "previous_inner_sha256": {
+    "0": "ff09690994266366a608acacff3852b482e7f1ec739bfacdb1ece35bea64e5f1",
+    "1": "e465bff3560e95b7cfb348f87342b8fbb660d9c904dc465330ef2e1b0107114a",
+    "2": "eb4179d2492b842418514123eb703a5254ad2c4d3303f02de4280624fe570367",
+    "3": "3878eb996b3c77dd275b07ab749b9b98f74ade040a7b53419fc99f873b018d55",
+    "4": "70467a2652cf5a4ef97040bb41bd9ac5a7d61544d0745ae4175033856c9ef53a"
+  },
+  "previous_choices": {
+    "0": "random",
+    "1": "random",
+    "2": "supervised",
+    "3": "random",
+    "4": "quantile"
+  },
+  "outer_folds": 5,
+  "selection": "highest mean inner positive F1; tie: fewer hard edges, then fewer cuts",
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "info_sha256": "280dd417560cb2056e7d2e84db2c8c17d45b81a5cf39bf2c586b539bbe4ef25a"
+}

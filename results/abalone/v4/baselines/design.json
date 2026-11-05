@@ -1,0 +1,61 @@
+{
+  "split_sha256": "4e6063221164aa7c7cd3c66c7741ad78baeebf7b5026e1c5cc32c54979d8800e",
+  "seeds": [
+    314,
+    2718,
+    161803
+  ],
+  "ridge_alphas": [
+    0.0,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "forests": [
+    {
+      "n_estimators": 400,
+      "max_depth": 20,
+      "min_samples_leaf": 2,
+      "max_features": 0.4,
+      "max_samples": 0.8
+    },
+    {
+      "n_estimators": 150,
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "max_features": 1.0,
+      "max_samples": null
+    },
+    {
+      "n_estimators": 800,
+      "max_depth": 12,
+      "min_samples_leaf": 2,
+      "max_features": 0.4,
+      "max_samples": 0.8
+    },
+    {
+      "n_estimators": 800,
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "max_features": 0.4,
+      "max_samples": 0.6
+    },
+    {
+      "n_estimators": 150,
+      "max_depth": 20,
+      "min_samples_leaf": 10,
+      "max_features": 0.7,
+      "max_samples": null
+    },
+    {
+      "n_estimators": 150,
+      "max_depth": null,
+      "min_samples_leaf": 8,
+      "max_features": 1.0,
+      "max_samples": 0.8
+    }
+  ],
+  "selection": "three inner folds, minimum mean RMSE; forest inner seed 314",
+  "outer": "one Ridge model and three independent forest seeds per test fold"
+}

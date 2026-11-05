@@ -1,0 +1,21 @@
+{
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "logistic_epochs": 5000,
+  "logistic_l2": [
+    0.0,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "name": "DIA-v4 manual logistic fixed 0.5",
+  "selection": "3-fold inner mean positive F1; tie: lower fold SD",
+  "source_sha256": {
+    "experiments/dia_logistic_fixed_threshold.py": "af4753a654d615cad1e0bf417f8b0ee33b1277aff1c27a9839ac15f6e457aa0b",
+    "experiments/dia_v4_baselines.py": "c4459622000036dde41be43acd700dee4304f660fbb18919fd255a7719b5a130",
+    "models/manual_glm/logistic.py": "a4b4eac57b17bc91fb66dc24a876fb664b68663f4a7e5950a3642bf9c3d8c62a"
+  },
+  "split_sha256": "3da5a063b047bbffc6bf876e82e9b1eacb424923e014c568fb88f8700d0a7e98",
+  "threshold": 0.5
+}

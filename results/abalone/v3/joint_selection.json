@@ -1,0 +1,68 @@
+{
+  "0": {
+    "setting": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "mean_inner_rmse": 2.165314690717224,
+    "candidates": 36
+  },
+  "1": {
+    "setting": {
+      "position": "quantile",
+      "count": 50,
+      "width": 64,
+      "fanin": 4,
+      "depth": 1
+    },
+    "mean_inner_rmse": 2.186171575445002,
+    "candidates": 9
+  },
+  "2": {
+    "setting": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 8,
+      "depth": 1
+    },
+    "mean_inner_rmse": 2.1806417117061563,
+    "candidates": 38
+  },
+  "3": {
+    "setting": {
+      "position": "quantile",
+      "count": 20,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "mean_inner_rmse": 2.175710596509251,
+    "candidates": 12
+  },
+  "4": {
+    "setting": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "mean_inner_rmse": 2.136387143209298,
+    "candidates": 20
+  },
+  "full": {
+    "setting": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "mean_inner_rmse": 2.1504223608143285,
+    "candidates": 21
+  }
+}

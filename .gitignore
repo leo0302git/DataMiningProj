@@ -8,6 +8,28 @@ __pycache__/
 models/rrl/log_folder/
 models/rrl/**/*.pth
 
+# Disk-backed experiment jobs stay local; summaries and final exports stay tracked.
+results/dia/v3/jobs/
+results/dia/v4/jobs/
+results/abalone/v3/jobs/
+results/abalone/v4/jobs/
+results/abalone/v4_original_anchor/jobs/
+results/dia/v3/runner.lock
+results/dia/v3/runner.pid
+results/dia/v4/runner.lock
+results/dia/v4/runner.pid
+results/abalone/v3/runner.lock
+results/abalone/v3/runner.pid
+results/abalone/v4/runner.lock
+results/abalone/v4/runner.pid
+results/v4_supervisor.lock
+results/v4_supervisor.log
+results/abalone/v3/runner.log
+results/abalone/v4/runner.log
+results/dia/v3/runner.log
+results/dia/v4/runner.log
+tmp/
+
 # OS/editor files
 .DS_Store
 .idea/

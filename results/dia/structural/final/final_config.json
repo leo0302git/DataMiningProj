@@ -1,0 +1,126 @@
+{
+  "chosen": {
+    "cutpoint_position": "quantile",
+    "cutpoint_count": 5,
+    "fan_in": "none",
+    "nlaf": "paper_mid",
+    "width": 64
+  },
+  "config": {
+    "threshold": "quantile",
+    "structure": "5@64",
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 1,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false
+  },
+  "max_fanin": null,
+  "decisions": [
+    {
+      "stage": "cutpoint_position",
+      "selected": "quantile",
+      "mean_inner_f1": 0.5937504701999999,
+      "candidates": {
+        "random": {
+          "mean_inner_f1": 0.5720179079833333,
+          "mean_hard_edges": 2103.5
+        },
+        "quantile": {
+          "mean_inner_f1": 0.5937504701999999,
+          "mean_hard_edges": 2213.0
+        },
+        "supervised": {
+          "mean_inner_f1": 0.57214981295,
+          "mean_hard_edges": 2460.6666666666665
+        }
+      }
+    },
+    {
+      "stage": "cutpoint_count",
+      "selected": 5,
+      "mean_inner_f1": 0.5937504701999999,
+      "candidates": {
+        "5": {
+          "mean_inner_f1": 0.5937504701999999,
+          "mean_hard_edges": 2213.0
+        },
+        "10": {
+          "mean_inner_f1": 0.5816279371166667,
+          "mean_hard_edges": 2458.0
+        },
+        "20": {
+          "mean_inner_f1": 0.5122886210666667,
+          "mean_hard_edges": 3148.6666666666665
+        }
+      }
+    },
+    {
+      "stage": "fan_in",
+      "selected": "none",
+      "mean_inner_f1": 0.5937504701999999,
+      "candidates": {
+        "none": {
+          "mean_inner_f1": 0.5937504701999999,
+          "mean_hard_edges": 2213.0
+        },
+        "16": {
+          "mean_inner_f1": 0.5883423072166667,
+          "mean_hard_edges": 1012.1666666666666
+        },
+        "8": {
+          "mean_inner_f1": 0.57899441295,
+          "mean_hard_edges": 512.0
+        }
+      }
+    },
+    {
+      "stage": "nlaf",
+      "selected": "paper_mid",
+      "mean_inner_f1": 0.60926420245,
+      "candidates": {
+        "paper_low": {
+          "mean_inner_f1": 0.6046929809666667,
+          "mean_hard_edges": 2444.6666666666665
+        },
+        "paper_mid": {
+          "mean_inner_f1": 0.60926420245,
+          "mean_hard_edges": 2620.8333333333335
+        },
+        "paper_high": {
+          "mean_inner_f1": 0.5937504701999999,
+          "mean_hard_edges": 2213.0
+        }
+      }
+    },
+    {
+      "stage": "width",
+      "selected": 64,
+      "mean_inner_f1": 0.6481199454666666,
+      "candidates": {
+        "16": {
+          "mean_inner_f1": 0.59211253355,
+          "mean_hard_edges": 1222.8333333333333
+        },
+        "32": {
+          "mean_inner_f1": 0.60926420245,
+          "mean_hard_edges": 2620.8333333333335
+        },
+        "64": {
+          "mean_inner_f1": 0.6481199454666666,
+          "mean_hard_edges": 4936.333333333333
+        }
+      }
+    }
+  ],
+  "final_seed": 314,
+  "final_train_samples": 597,
+  "rule_count": 124,
+  "used_edges": 2527,
+  "reload_hard_logit_max_delta": 0.0,
+  "evaluation": "Use D1-D5 outer-fold records; full-data model has no held-out score"
+}

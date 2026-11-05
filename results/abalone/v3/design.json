@@ -1,0 +1,87 @@
+{
+  "base": {
+    "count": 20,
+    "depth": 1,
+    "fanin": null,
+    "position": "quantile",
+    "width": 64
+  },
+  "checkpoint": "one fit; interrupted fits restart with the same seed",
+  "data_sha256": "de37cdcdcaaa50c309d514f248f7c2302a5f1f88c168905eba23fe2fbc78449f",
+  "fixed_interaction": "quantile/tree x no-cap/cap8, fitted only on training data",
+  "full_inner": "KFold(3, shuffle=True, random_state=2026)",
+  "grid_gate": "paired inner RMSE gain >= 0.01 in at least 4/6 fits; fanin also enters for >=25% fewer edges with RMSE loss <=0.01",
+  "inner": "KFold(3, shuffle=True, random_state=100+outer_fold)",
+  "job_timeout_seconds": 3600,
+  "name": "Abalone-v3",
+  "options": {
+    "count": [
+      10,
+      20,
+      40,
+      50
+    ],
+    "depth": [
+      1,
+      2,
+      3
+    ],
+    "fanin": [
+      null,
+      4,
+      8,
+      12,
+      16
+    ],
+    "position": [
+      "quantile",
+      "local_supervised",
+      "tree"
+    ],
+    "width": [
+      32,
+      64,
+      128,
+      256
+    ]
+  },
+  "outer": "KFold(5, shuffle=True, random_state=0)",
+  "seeds": [
+    314,
+    2718
+  ],
+  "selection": "lowest mean inner RMSE; within 0.01 Rings prefer fewer logical edges",
+  "source_sha256": {
+    "analysis/abalone_eda.py": "286a8a8ac49b920d07e1a70569f86796fe5f3a882b6e51e8c3f36c0df1ddbfa0",
+    "analysis/eda.py": "0917b1a4863ec9449403ecf647edc84e7471ee791467d0f426e715bd6bf56958",
+    "experiments/abalone_pure_rrl.py": "5832aa8b0f1bfc6d1667a56d1e0c100cb19b10453a209e8881627c1c548bc634",
+    "experiments/abalone_v3.py": "f6f9e1ddac40378fc654344992480bfe191f82fdc72868d8de531ab951b452a0",
+    "experiments/explore_abalone.py": "1b72fd8dd7c5a4a9ca3e03c1ec6e5dfd970aa38fbbfbd8e847173b6ce37824fe",
+    "experiments/run_abalone.py": "1a8f41303773557c44ab224c6e0b4eef4f036489a8b8fd2ed30450ad60176e69",
+    "models/manual_glm/ridge.py": "a6cbc8d6ad88ad9f488aa43f19b75615953f456d826ed8b71816eb047279914f",
+    "models/rrl/abalone.py": "ce54109ee17977424ee4b9856392aa6f4ada28589d76896c3304614a755e630b",
+    "models/rrl/abalone_refine.py": "33cc5ef690baefe7487ef18d4055fc70fdc07858efab3fbeed2761db950e49e6",
+    "models/rrl/rrl/components.py": "6209facdd8426d45435e4462c7f30093f5de1b888d88bbb49a31eda76ac4d0e3",
+    "models/rrl/rrl/models.py": "825e74548670c726c538d97ee4ac8645ef9f5e744107d04cab74ae455c961da7",
+    "models/rrl/rrl/utils.py": "00b1c8f2cb3c35d77fa42360aef4e0c376001b2002409d69878437d2769813e2"
+  },
+  "split_sha256": "13fe290b470424130737e689900a7851d4be8510e14a5afab2d8494b0e28a717",
+  "train": {
+    "alpha": 0.999,
+    "beta": 8,
+    "epochs": 320,
+    "full_categories": false,
+    "gamma": 3,
+    "init_literals": 0,
+    "loss": "huber",
+    "lr": 0.002,
+    "min_delta": 0.001,
+    "monitor_every": 10,
+    "paired_init": true,
+    "rule_head_alpha": 0.1,
+    "stop_patience": 3,
+    "transform": "log",
+    "use_not": false,
+    "wd": 0.0
+  }
+}

@@ -168,7 +168,7 @@ class RRL:
 
     def train_model(self, data_loader=None, valid_loader=None, epoch=50, lr=0.01, lr_decay_epoch=100, 
                     lr_decay_rate=0.75, weight_decay=0.0, log_iter=50,
-                    class_weights=None):
+                    class_weights=None, post_step=None):
 
         if data_loader is None:
             raise Exception("Data loader is unavailable!")
@@ -229,6 +229,8 @@ class RRL:
                         abs_gradient_max = max(abs_gradient_max, torch.max(torch.abs(param.grad)).item())
                         abs_gradient_avg += torch.mean(torch.abs(param.grad)).item()
                 self.clip()
+                if post_step is not None:
+                    post_step(self)
 
                 if self.is_rank0 and (cnt % (TEST_CNT_MOD * (1 if self.save_best else 10)) == 0):
                     if valid_loader is not None:

@@ -1,0 +1,3 @@
+outer_fold,seed,strategy,count,selected_count,accuracy,balanced_accuracy,macro_f1,positive_precision,positive_recall,positive_f1,roc_auc,pr_auc,cut_unique_fraction,condition_occupied_fraction,hard_edges_all_nodes,hard_logit_max_delta,rule_count,used_edges
+2,314,supervised,5,5,0.8319327731,0.7252873563,0.7468085106,0.7142857143,0.5172413793,0.6,0.8122605364,0.7342354528,0.6806818182,0.7681818182,2306,0,58,1231
+2,2718,supervised,5,5,0.8823529412,0.7703065134,0.8113677536,0.9411764706,0.5517241379,0.6956521739,0.8775862069,0.8171600189,0.6806818182,0.7681818182,2612,0,60,1559

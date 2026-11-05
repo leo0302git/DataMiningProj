@@ -1,0 +1,320 @@
+{
+  "0": {
+    "base": {
+      "position": "random",
+      "count": 5,
+      "width": 32,
+      "fanin": null,
+      "depth": 1
+    },
+    "winners": {
+      "position": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "count": {
+        "position": "random",
+        "count": 10,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "width": {
+        "position": "random",
+        "count": 5,
+        "width": 48,
+        "fanin": null,
+        "depth": 1
+      },
+      "fanin": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": 16,
+        "depth": 1
+      },
+      "depth": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      }
+    },
+    "active": {
+      "position": false,
+      "count": true,
+      "width": true,
+      "fanin": true,
+      "depth": false
+    }
+  },
+  "1": {
+    "base": {
+      "position": "random",
+      "count": 5,
+      "width": 32,
+      "fanin": null,
+      "depth": 1
+    },
+    "winners": {
+      "position": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "count": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "width": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "fanin": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": 24,
+        "depth": 1
+      },
+      "depth": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      }
+    },
+    "active": {
+      "position": false,
+      "count": false,
+      "width": false,
+      "fanin": true,
+      "depth": false
+    }
+  },
+  "2": {
+    "base": {
+      "position": "random",
+      "count": 5,
+      "width": 32,
+      "fanin": null,
+      "depth": 1
+    },
+    "winners": {
+      "position": {
+        "position": "supervised",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "count": {
+        "position": "random",
+        "count": 10,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "width": {
+        "position": "random",
+        "count": 5,
+        "width": 64,
+        "fanin": null,
+        "depth": 1
+      },
+      "fanin": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": 8,
+        "depth": 1
+      },
+      "depth": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      }
+    },
+    "active": {
+      "position": false,
+      "count": false,
+      "width": true,
+      "fanin": true,
+      "depth": false
+    }
+  },
+  "3": {
+    "base": {
+      "position": "random",
+      "count": 5,
+      "width": 32,
+      "fanin": null,
+      "depth": 1
+    },
+    "winners": {
+      "position": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "count": {
+        "position": "random",
+        "count": 7,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "width": {
+        "position": "random",
+        "count": 5,
+        "width": 24,
+        "fanin": null,
+        "depth": 1
+      },
+      "fanin": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": 16,
+        "depth": 1
+      },
+      "depth": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      }
+    },
+    "active": {
+      "position": false,
+      "count": true,
+      "width": true,
+      "fanin": true,
+      "depth": false
+    }
+  },
+  "4": {
+    "base": {
+      "position": "random",
+      "count": 5,
+      "width": 32,
+      "fanin": null,
+      "depth": 1
+    },
+    "winners": {
+      "position": {
+        "position": "quantile",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "count": {
+        "position": "random",
+        "count": 7,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "width": {
+        "position": "random",
+        "count": 5,
+        "width": 64,
+        "fanin": null,
+        "depth": 1
+      },
+      "fanin": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": 12,
+        "depth": 1
+      },
+      "depth": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      }
+    },
+    "active": {
+      "position": true,
+      "count": true,
+      "width": true,
+      "fanin": true,
+      "depth": false
+    }
+  },
+  "full": {
+    "base": {
+      "position": "random",
+      "count": 5,
+      "width": 32,
+      "fanin": null,
+      "depth": 1
+    },
+    "winners": {
+      "position": {
+        "position": "quantile",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "count": {
+        "position": "random",
+        "count": 3,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      },
+      "width": {
+        "position": "random",
+        "count": 5,
+        "width": 64,
+        "fanin": null,
+        "depth": 1
+      },
+      "fanin": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": 8,
+        "depth": 1
+      },
+      "depth": {
+        "position": "random",
+        "count": 5,
+        "width": 32,
+        "fanin": null,
+        "depth": 1
+      }
+    },
+    "active": {
+      "position": true,
+      "count": true,
+      "width": true,
+      "fanin": true,
+      "depth": false
+    }
+  }
+}

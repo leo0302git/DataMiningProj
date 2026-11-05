@@ -1,0 +1,17 @@
+{
+  "round": "D5 prespecified width-16 outer diagnostic",
+  "source_design_sha256": "be58a84e4b503026c4c9f01fe1738531650cef623e59951e6319abb110d36d59",
+  "source_inner_sha256": {
+    "0": "4da8d2f29d8d6859e0190b30cdaee8a0015fe37a472f50bbbcafe588da42664d",
+    "1": "c7358d6c632222947ac07f65ae91718cfa6d5be1d6872541afad201b2fc348fb",
+    "2": "da20a4538505c70caed295051b5b18cecf8297a7369960ae9f08098bc37424d0",
+    "3": "6282b627b05dc76a01c9f527ee0dbfd0b218956d604c7ebd225b0156d0f78e5a",
+    "4": "195f37b12ede650e636acaef32c49b7f87e6bd20450f1a5522153fa7ecdc5677"
+  },
+  "width": 16,
+  "seeds": [
+    314,
+    2718
+  ],
+  "used_for_selection": false
+}

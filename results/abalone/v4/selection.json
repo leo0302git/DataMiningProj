@@ -1,0 +1,462 @@
+{
+  "r0_f0": {
+    "grid": {
+      "position": "quantile",
+      "count": 100,
+      "width": 160,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r0_f1": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 160,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 160,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r0_f2": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 45,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r0_f3": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 45,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r0_f4": {
+    "grid": {
+      "position": "quantile",
+      "count": 55,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 100,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 160,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r1_f0": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r1_f1": {
+    "grid": {
+      "position": "quantile",
+      "count": 100,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 45,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 224,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r1_f2": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 224,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 75,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r1_f3": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r1_f4": {
+    "grid": {
+      "position": "quantile",
+      "count": 60,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 75,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r2_f0": {
+    "grid": {
+      "position": "quantile",
+      "count": 45,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r2_f1": {
+    "grid": {
+      "position": "quantile",
+      "count": 55,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 100,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r2_f2": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r2_f3": {
+    "grid": {
+      "position": "quantile",
+      "count": 55,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 45,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r2_f4": {
+    "grid": {
+      "position": "quantile",
+      "count": 60,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r3_f0": {
+    "grid": {
+      "position": "quantile",
+      "count": 55,
+      "width": 96,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r3_f1": {
+    "grid": {
+      "position": "quantile",
+      "count": 60,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 55,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r3_f2": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r3_f3": {
+    "grid": {
+      "position": "quantile",
+      "count": 100,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 40,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 80,
+      "fanin": 4,
+      "depth": 1
+    }
+  },
+  "r3_f4": {
+    "grid": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    },
+    "count_only": {
+      "position": "quantile",
+      "count": 45,
+      "width": 128,
+      "fanin": 4,
+      "depth": 1
+    },
+    "width_only": {
+      "position": "quantile",
+      "count": 50,
+      "width": 112,
+      "fanin": 4,
+      "depth": 1
+    }
+  }
+}

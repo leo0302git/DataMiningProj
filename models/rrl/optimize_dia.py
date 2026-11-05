@@ -128,11 +128,18 @@ def loaders(X_df, y_df, f_df, train_index, eval_index, config, seed):
     return encoder, train_loader, eval_loader, cut_points, labels
 
 
-def fit_model(X_df, y_df, f_df, train_index, eval_index, config, seed):
+def fit_model(X_df, y_df, f_df, train_index, eval_index, config, seed,
+              paired_initialization=False, max_fanin=None):
     torch.manual_seed(seed)
     np.random.seed(seed)
     encoder, train_loader, eval_loader, cut_points, labels = loaders(
         X_df, y_df, f_df, train_index, eval_index, config, seed)
+    if paired_initialization:
+        if cut_points is None:
+            count = int(config['structure'].split('@')[0])
+            generator = torch.Generator().manual_seed(seed)
+            cut_points = torch.randn(count, encoder.continuous_flen, generator=generator)
+        torch.manual_seed(seed)
     dimensions = [
         (encoder.discrete_flen, encoder.continuous_flen),
         *map(int, config['structure'].split('@')),
@@ -151,6 +158,9 @@ def fit_model(X_df, y_df, f_df, train_index, eval_index, config, seed):
         temperature=config['temperature'],
         cut_points=cut_points,
     )
+    if max_fanin is not None:
+        from abalone import project_fanin
+        project_fanin(model, max_fanin)
     counts = np.bincount(labels)
     class_weights = len(labels) / (2 * counts) if config['weighted'] else None
     model.train_model(
@@ -160,6 +170,8 @@ def fit_model(X_df, y_df, f_df, train_index, eval_index, config, seed):
         lr_decay_epoch=100,
         weight_decay=config['weight_decay'],
         class_weights=class_weights,
+        post_step=(lambda trained: project_fanin(trained, max_fanin))
+        if max_fanin is not None else None,
     )
     return model, encoder, train_loader, eval_loader
 

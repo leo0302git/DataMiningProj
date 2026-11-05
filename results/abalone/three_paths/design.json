@@ -1,0 +1,16 @@
+{
+  "methods": [
+    "reference",
+    "ordinal",
+    "replace_rules",
+    "learn_cuts"
+  ],
+  "seed": 314,
+  "folds": 3,
+  "epochs": 200,
+  "cuts": 50,
+  "width": 128,
+  "cap": 4,
+  "split_seed": 11,
+  "data": "/Users/leo/Desktop/COURSE/DataMining/Proj/data/raw/abalone/abalone.data"
+}

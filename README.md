@@ -4,6 +4,8 @@
 
 成员阅读入口：[大作业协作总览](docs/ONEPAGE.md)。任务要求、数据发现、模型方法、实验历程、指标解释和讨论事项集中在这一页。
 
+下一轮纯规则优化分别见 [DIA 计划](docs/DIA-RRL-OPTIMIZATION-PLAN.md)与 [Abalone 计划](docs/ABALONE-RRL-OPTIMIZATION-PLAN.md)。
+
 ## 项目范围
 
 - DIA：使用 RDKit 数值描述符进行二分类；`SMILES` 仅作为标识，不参与建模。

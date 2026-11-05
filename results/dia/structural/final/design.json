@@ -1,0 +1,68 @@
+{
+  "stages": [
+    {
+      "name": "cutpoint_position",
+      "candidates": [
+        "random",
+        "quantile",
+        "supervised"
+      ]
+    },
+    {
+      "name": "cutpoint_count",
+      "candidates": [
+        5,
+        10,
+        20
+      ]
+    },
+    {
+      "name": "fan_in",
+      "candidates": [
+        "none",
+        16,
+        8
+      ]
+    },
+    {
+      "name": "nlaf",
+      "candidates": [
+        "paper_low",
+        "paper_mid",
+        "paper_high"
+      ]
+    },
+    {
+      "name": "width",
+      "candidates": [
+        16,
+        32,
+        64
+      ]
+    }
+  ],
+  "anchor": {
+    "threshold": "random",
+    "structure": "5@32",
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false
+  },
+  "seeds": [
+    314,
+    2718
+  ],
+  "inner_folds": 3,
+  "inner_split_seed": 2026,
+  "final_seed": 314,
+  "selection": "highest mean inner positive F1; tie: fewer hard edges, then candidate order",
+  "d5_design_sha256": "be58a84e4b503026c4c9f01fe1738531650cef623e59951e6319abb110d36d59",
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "info_sha256": "280dd417560cb2056e7d2e84db2c8c17d45b81a5cf39bf2c586b539bbe4ef25a"
+}

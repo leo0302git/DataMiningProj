@@ -1,0 +1,32 @@
+{
+  "round": "D1 fixed candidate-cut position",
+  "anchor": {
+    "threshold": "random",
+    "structure": "5@32",
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false
+  },
+  "strategies": [
+    "random",
+    "quantile",
+    "supervised"
+  ],
+  "seeds": [
+    314,
+    2718
+  ],
+  "outer_folds": 5,
+  "outer_split_seed": 0,
+  "inner_split_seed": "100 + outer_fold",
+  "selection": "highest mean inner positive F1; tie: fewer hard edges, then strategy order",
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "info_sha256": "280dd417560cb2056e7d2e84db2c8c17d45b81a5cf39bf2c586b539bbe4ef25a",
+  "anchor_sha256": "4db2db3734d1c48ea79042711b862a92229fbbb11a8c9fdc6f18ac63b0095b1c"
+}

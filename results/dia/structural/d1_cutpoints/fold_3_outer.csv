@@ -1,0 +1,3 @@
+outer_fold,seed,strategy,selected_strategy,accuracy,balanced_accuracy,macro_f1,positive_precision,positive_recall,positive_f1,roc_auc,pr_auc,cut_unique_fraction,condition_occupied_fraction,hard_edges_all_nodes,hard_logit_max_delta,rule_count,used_edges
+3,314,random,random,0.7983193277,0.7381226054,0.7325842697,0.5806451613,0.6206896552,0.6,0.7950191571,0.6272347613,1,0.6045454545,1877,0,55,1213
+3,2718,random,random,0.8151260504,0.725862069,0.7365136876,0.64,0.5517241379,0.5925925926,0.812835249,0.7103492116,1,0.575,2480,0,48,1303

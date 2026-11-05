@@ -1,0 +1,371 @@
+{
+  "logistic_epochs": 5000,
+  "logistic_l2": [
+    0.0,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "name": "DIA-v4 paired baselines",
+  "rf_model_seeds": [
+    314,
+    2718,
+    161803
+  ],
+  "rf_n_estimators": 300,
+  "rf_options": [
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": 1.0,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": 1.0,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": 0.5,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": 0.5,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": 1.0,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": 1.0,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": "sqrt",
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": 0.5,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": 0.5,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": 4,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 4,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 1.0,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": 1.0,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 0.5,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": 0.5,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 1.0,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": 1.0,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": "sqrt",
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": "sqrt",
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 0.5,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": 0.5,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": 8,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": 8,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 1
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 3
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": null,
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    },
+    {
+      "class_weight": "balanced_subsample",
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    }
+  ],
+  "selection": "3-fold inner mean positive F1; tie: lower fold SD, then threshold nearer 0.5",
+  "sklearn_version": "1.9.1",
+  "source_sha256": {
+    "experiments/dia_v4_baselines.py": "c4459622000036dde41be43acd700dee4304f660fbb18919fd255a7719b5a130",
+    "models/manual_glm/logistic.py": "a4b4eac57b17bc91fb66dc24a876fb664b68663f4a7e5950a3642bf9c3d8c62a"
+  },
+  "thresholds": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "v4_data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "v4_split_sha256": "3da5a063b047bbffc6bf876e82e9b1eacb424923e014c568fb88f8700d0a7e98"
+}

@@ -1,0 +1,71 @@
+{
+  "base": {
+    "count": 5,
+    "depth": 1,
+    "fanin": null,
+    "position": "random",
+    "width": 32
+  },
+  "comparison": "fixed anchor, DIA-v3 cap-only choices, full two-dimensional grid",
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "fanins": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    20,
+    24,
+    null
+  ],
+  "info_sha256": "280dd417560cb2056e7d2e84db2c8c17d45b81a5cf39bf2c586b539bbe4ef25a",
+  "job_timeout_seconds": 3600,
+  "model_seeds": [
+    314,
+    2718,
+    161803
+  ],
+  "name": "DIA-v4",
+  "selection": "mean inner positive F1; within 0.005, prefer fewer used edges",
+  "source_sha256": {
+    "experiments/dia_v3.py": "74c9ae7d2c67c38fbaa06e70d1b865d76578bdbc7e0247e41870653e8d2590fa",
+    "experiments/dia_v4.py": "e4aefb5480b50fb02922a5bbfbd79fee861ad94e40430b532772abc8431001d1",
+    "models/rrl/abalone.py": "ce54109ee17977424ee4b9856392aa6f4ada28589d76896c3304614a755e630b",
+    "models/rrl/optimize_dia.py": "bca74ce6950b20fef7906d7ea70e7f70fd8bf91a6c6d2246dd8e8905e0b8ae51",
+    "models/rrl/rrl/components.py": "6209facdd8426d45435e4462c7f30093f5de1b888d88bbb49a31eda76ac4d0e3",
+    "models/rrl/rrl/models.py": "825e74548670c726c538d97ee4ac8645ef9f5e744107d04cab74ae455c961da7",
+    "models/rrl/rrl/utils.py": "00b1c8f2cb3c35d77fa42360aef4e0c376001b2002409d69878437d2769813e2"
+  },
+  "split_seeds": [
+    11,
+    23,
+    37,
+    53
+  ],
+  "split_sha256": "3da5a063b047bbffc6bf876e82e9b1eacb424923e014c568fb88f8700d0a7e98",
+  "train": {
+    "alpha": 0.999,
+    "beta": 8,
+    "epochs": 160,
+    "gamma": 3,
+    "learning_rate": 0.005,
+    "temperature": 1.0,
+    "use_not": false,
+    "weight_decay": 0.0,
+    "weighted": false
+  },
+  "widths": [
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72
+  ]
+}

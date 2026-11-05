@@ -138,7 +138,7 @@ def rule_diagnostics(model, X):
 
 
 def initialize_paired(model, state, seed, literals=0, max_fanin=None):
-    """Pair common input rows and output weights, independently of global RNG.
+    """Pair common first-layer inputs and initialize later layers from named streams.
 
     Short rules choose from the shared drop-first vocabulary. A full-only Sex
     category starts with small positive weights and remains learnable, so adding
@@ -146,9 +146,12 @@ def initialize_paired(model, state, seed, literals=0, max_fanin=None):
     """
     if literals not in (0, 1, 2, 4):
         raise ValueError('init_literals must be 0, 1, 2 or 4')
-    if len(model.net.layer_list) != 3:
+    if len(model.net.layer_list) < 3:
+        raise ValueError('Paired initialization requires a logical layer')
+    if literals and len(model.net.layer_list) != 3:
         raise ValueError('Paired short-rule initialization supports one logical layer')
-    binary, logical, output = model.net.layer_list
+    binary, *logical_layers, output = model.net.layer_list
+    logical = logical_layers[0]
     names = ['Sex='+value for value in encoded_categories(state)]
     groups = ['Sex']*len(names)
     if binary.use_not:
@@ -169,6 +172,12 @@ def initialize_paired(model, state, seed, literals=0, max_fanin=None):
         for kind, layer in [('conjunction', logical.con_layer), ('disjunction', logical.dis_layer)]:
             for row, name in enumerate(names):
                 layer.W[row].copy_(.5*torch.rand(layer.n, generator=generator(kind+':'+name)))
+        for depth, later in enumerate(logical_layers[1:], start=2):
+            for kind, layer in [('conjunction', later.con_layer),
+                                ('disjunction', later.dis_layer)]:
+                for row in range(layer.W.shape[0]):
+                    layer.W[row].copy_(.5*torch.rand(
+                        layer.n, generator=generator(f'layer{depth}:{kind}:row{row}')))
         bound = output.fc1.in_features**-.5
         output.fc1.weight.uniform_(-bound, bound, generator=generator('output:weight'))
         output.fc1.bias.uniform_(-bound, bound, generator=generator('output:bias'))

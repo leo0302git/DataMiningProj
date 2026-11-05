@@ -1,0 +1,68 @@
+{
+  "0": {
+    "setting": {
+      "position": "random",
+      "count": 10,
+      "width": 24,
+      "fanin": 12,
+      "depth": 1
+    },
+    "mean_inner_positive_f1": 0.5853414827629172,
+    "candidates": 36
+  },
+  "1": {
+    "setting": {
+      "position": "random",
+      "count": 5,
+      "width": 32,
+      "fanin": 24,
+      "depth": 1
+    },
+    "mean_inner_positive_f1": 0.585625634750183,
+    "candidates": 3
+  },
+  "2": {
+    "setting": {
+      "position": "random",
+      "count": 5,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    "mean_inner_positive_f1": 0.5765623258541023,
+    "candidates": 14
+  },
+  "3": {
+    "setting": {
+      "position": "random",
+      "count": 5,
+      "width": 48,
+      "fanin": 12,
+      "depth": 1
+    },
+    "mean_inner_positive_f1": 0.5987946511556448,
+    "candidates": 36
+  },
+  "4": {
+    "setting": {
+      "position": "quantile",
+      "count": 7,
+      "width": 64,
+      "fanin": 8,
+      "depth": 1
+    },
+    "mean_inner_positive_f1": 0.6142351956914027,
+    "candidates": 108
+  },
+  "full": {
+    "setting": {
+      "position": "quantile",
+      "count": 3,
+      "width": 48,
+      "fanin": 12,
+      "depth": 1
+    },
+    "mean_inner_positive_f1": 0.6557493852874806,
+    "candidates": 108
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "setting": {
+    "position": "random",
+    "count": 5,
+    "width": 56,
+    "fanin": 12,
+    "depth": 1
+  },
+  "config": {
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false,
+    "threshold": "random",
+    "structure": "5@56"
+  },
+  "seed": 314,
+  "note": "The full-data model has no independent test score."
+}

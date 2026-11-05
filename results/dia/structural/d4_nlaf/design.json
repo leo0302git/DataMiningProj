@@ -1,0 +1,76 @@
+{
+  "round": "D4 novel logical activation function parameter group",
+  "anchor": {
+    "threshold": "random",
+    "structure": "5@32",
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false
+  },
+  "nlaf": {
+    "paper_low": [
+      0.9,
+      3,
+      3
+    ],
+    "paper_mid": [
+      0.999,
+      8,
+      1
+    ],
+    "paper_high": [
+      0.999,
+      8,
+      3
+    ]
+  },
+  "seeds": [
+    314,
+    2718
+  ],
+  "previous_design_sha256": "f937015aa12fb6ea60b84d1de3f1fc9cf9915b57d5d390e6b1a839302a20a13b",
+  "previous_inner_sha256": {
+    "0": "bc5254870d72d18a90f8a5fca6177d9aafac124171449d1bcfcfc3c618804873",
+    "1": "acc98154e6ffd6308a08cbbc4ca703c8942bf2f1c7f89545f5d0470aebeaeb9a",
+    "2": "84549e501e6beac75c9ecbef093d28f24ff23d1e85fc763692b0a5616efce73c",
+    "3": "8136e1df0131040b99f543ec68ea2cb30970a2501a94132f185dad1b848b393d",
+    "4": "7d0a08a2bb072eeeb52b785c56370cdc9240a0496641ae15b12f2fb13cfd5fbc"
+  },
+  "previous_choices": {
+    "0": {
+      "strategy": "random",
+      "count": 10,
+      "cap": "none"
+    },
+    "1": {
+      "strategy": "random",
+      "count": 5,
+      "cap": "none"
+    },
+    "2": {
+      "strategy": "supervised",
+      "count": 5,
+      "cap": "none"
+    },
+    "3": {
+      "strategy": "random",
+      "count": 5,
+      "cap": "16"
+    },
+    "4": {
+      "strategy": "quantile",
+      "count": 5,
+      "cap": "8"
+    }
+  },
+  "outer_folds": 5,
+  "selection": "highest mean inner positive F1; tie: fewer hard edges, then NLAF name",
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "info_sha256": "280dd417560cb2056e7d2e84db2c8c17d45b81a5cf39bf2c586b539bbe4ef25a"
+}

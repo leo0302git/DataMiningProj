@@ -1,0 +1,27 @@
+{
+  "setting": {
+    "position": "quantile",
+    "count": 3,
+    "width": 48,
+    "fanin": 12,
+    "depth": 1
+  },
+  "config": {
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false,
+    "threshold": "quantile",
+    "structure": "3@48"
+  },
+  "seed": 314,
+  "model_job": "jobs/3470f8f298e0fbcdc081",
+  "model_file": "final_model.pth",
+  "rules_file": "final_rules.txt",
+  "note": "The full-data model has no independent test score."
+}

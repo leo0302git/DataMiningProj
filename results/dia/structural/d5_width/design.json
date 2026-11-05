@@ -1,0 +1,69 @@
+{
+  "round": "D5 number of AND and OR rule nodes",
+  "anchor": {
+    "threshold": "random",
+    "structure": "5@32",
+    "learning_rate": 0.005,
+    "weight_decay": 0.0,
+    "weighted": false,
+    "alpha": 0.999,
+    "beta": 8,
+    "gamma": 3,
+    "epochs": 160,
+    "temperature": 1.0,
+    "use_not": false
+  },
+  "widths": [
+    16,
+    32,
+    64
+  ],
+  "seeds": [
+    314,
+    2718
+  ],
+  "previous_design_sha256": "1b07f6c895b54d7163e275b17a047c51752896934610afa23ae39d2e219d8eec",
+  "previous_inner_sha256": {
+    "0": "15a8f122342633a5f79b5a0679fd384ca189c44ce289510cdda12cb6f1570e09",
+    "1": "a03349d9c83c9cc356248922a1357ce60db986a2e0a6d3aea9b2c579ec19b584",
+    "2": "c9b73aeca4c7fa03cc1d47493fd3cc9540587f50fd85b35f1438b6eb15072494",
+    "3": "87a573f74e458dfa513a08a3d314dc941892bf3b28d46dd247c414ceffe5b456",
+    "4": "d352bd24ce91444b01b10eb51a513862d5604b3d05e4005cec4b11c959099e94"
+  },
+  "previous_choices": {
+    "0": {
+      "strategy": "random",
+      "count": 10,
+      "cap": "none",
+      "nlaf": "paper_high"
+    },
+    "1": {
+      "strategy": "random",
+      "count": 5,
+      "cap": "none",
+      "nlaf": "paper_high"
+    },
+    "2": {
+      "strategy": "supervised",
+      "count": 5,
+      "cap": "none",
+      "nlaf": "paper_high"
+    },
+    "3": {
+      "strategy": "random",
+      "count": 5,
+      "cap": "16",
+      "nlaf": "paper_high"
+    },
+    "4": {
+      "strategy": "quantile",
+      "count": 5,
+      "cap": "8",
+      "nlaf": "paper_high"
+    }
+  },
+  "outer_folds": 5,
+  "selection": "highest mean inner positive F1; tie: fewer hard edges, then narrower",
+  "data_sha256": "d5dec2ba85b388f8652e85e8c0e053bf3aae841b0953c1bac46ecafe3e017dd6",
+  "info_sha256": "280dd417560cb2056e7d2e84db2c8c17d45b81a5cf39bf2c586b539bbe4ef25a"
+}
