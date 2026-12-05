@@ -2,9 +2,9 @@
 
 2026 年秋季数据挖掘课程大作业：在两个表格数据集上比较可解释模型与基线模型。
 
-成员阅读入口：[大作业协作总览](docs/ONEPAGE.md)。任务要求、数据发现、模型方法、实验历程、指标解释和讨论事项集中在这一页。
+成员阅读入口：[大作业简介](docs/GROUP-BRIEF.md)；需要查看逐轮实验和指标时，再读[大作业协作总览](docs/ONEPAGE.md)。
 
-下一轮纯规则优化分别见 [DIA 计划](docs/DIA-RRL-OPTIMIZATION-PLAN.md)与 [Abalone 计划](docs/ABALONE-RRL-OPTIMIZATION-PLAN.md)。
+最终报告见 `output/pdf/DM-course-report.pdf`；实验代码位于 `experiments/`。
 
 ## 项目范围
 
@@ -18,14 +18,30 @@
 - `analysis/`：可复现的数据分析与作图脚本。
 - `results/eda/`：纳入 Git 的 EDA 统计表与精选图片。
 - `models/rrl/`：固定版本的上游 RRL 副本，来源见其中的 `UPSTREAM.md`。
-- `models/linear/`、`models/tree_ensemble/`、`models/manual_glm/`：独立对比模型。
+- `models/tree_ensemble/`、`models/manual_glm/`：独立对比模型。
 - `download_data.py`：下载并校验课程所需的官方原始数据。
 
 ## 初始化
 
 ```bash
 uv sync
-python download_data.py
+uv run python download_data.py
+uv run python models/rrl/prepare_dia.py
+uv run python models/rrl/prepare_abalone.py
+uv run pytest -q
 ```
 
-仓库已包含当前使用的 UCI 官方原始数据；下载脚本用于缺失时重新获取并校验。脚本、文档、体积合理的数据与实验结果默认纳入 Git；训练日志和模型权重仍忽略，未来出现的大文件再按具体文件处理。
+上述命令会校验或下载官方数据、制备 RRL 输入并验证代码。课程提交包包含原始数据和文档，不含体积较大的逐任务训练缓存；包内保留两任务重复五折实验的 `design.json` 和 `splits.json`。Git 仓库另保存实验汇总、预测、规则与最终模型。
+
+## 复现优化实验
+
+从单因素实验到二维网格实验，按下面的顺序在项目根目录运行；`--output` 将新记录写到仓库外，保留已归档的结果。实验量较大，可按机器资源调整 `--workers`，中断后原命令可续跑。
+
+```bash
+uv run python experiments/dia_v3.py run --output ../tmp/reproduce/dia-v3 --workers 4
+uv run python experiments/dia_v4.py run --output ../tmp/reproduce/dia-v4 --workers 4
+uv run python experiments/abalone_v3.py run --output ../tmp/reproduce/abalone-v3 --workers 4
+uv run python experiments/abalone_v4.py run --output ../tmp/reproduce/abalone-v4 --workers 4
+```
+
+两轮的固定配置、数据划分、逐折预测和模型选择结果见 `results/dia/` 与 `results/abalone/`；实验动机与结论见 `docs/DIA-RRL-OPTIMIZATION-PLAN.md`、`docs/ABALONE-RRL-OPTIMIZATION-PLAN.md` 和最终报告。
